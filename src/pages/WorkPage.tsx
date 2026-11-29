@@ -40,6 +40,13 @@ export function WorkPage() {
         list = list.filter((p) => p.subcategory === selectedFoodSubfolder);
       }
     }
+    if (selectedCategory === 'REELS') {
+      const gi = (g?: string) => {
+        const i = reelsGroups.findIndex((x) => x === g);
+        return i === -1 ? reelsGroups.length : i;
+      };
+      list = list.map((p, i) => ({ p, i })).sort((a, b) => gi(a.p.parentGroup) - gi(b.p.parentGroup) || a.i - b.i).map((x) => x.p);
+    }
     return list;
   }, [publishedProjects, selectedCategory, selectedReelsGroup, selectedFoodSubfolder]);
 

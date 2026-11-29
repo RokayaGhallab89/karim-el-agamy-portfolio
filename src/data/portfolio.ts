@@ -1,5 +1,4 @@
 import doorCommercialSetImg from '../assets/images/door_commercial_set_1795968027980.jpg';
-import doorBtsRigImg from '../assets/images/door_bts_rig_1795968028080.jpg';
 import doorInfoDeskBookImg from '../assets/images/door_info_desk_book_1795969031852.jpg';
 
 export type DoorId = 'home' | 'work' | 'commercial' | 'bts' | 'info' | 'contact';
@@ -313,9 +312,9 @@ export const doors: DoorItem[] = [
     title: 'BTS',
     subtitle: 'Editing suite & process',
     route: '/bts',
-    image: doorBtsRigImg,
+    image: assets.photos.doorBts,
     imageAlt:
-      'Rigged cinema camera on a dark production stage with warm golden key light rimming the lens and matte box',
+      'Karim at his editing suite, working on a timeline in post-production',
     grading: {
       focusX: '50%',
       focusY: '42%',
@@ -411,9 +410,9 @@ export const workCategories: {
 ];
 
 export const reelsGroups: ReelsGroup[] = [
+  'Infinix',
   'Magic Cell',
   'Interviews',
-  'Infinix',
   'Food',
   'Clinic',
   'The Devil Palace',
@@ -542,31 +541,6 @@ export const projects: ProjectItem[] = [
       { role: 'Graphics', name: 'Mahmoud Reda' },
       { role: 'Voice Over', name: 'Ashraf Eid' },
     ],
-    verificationStatus: 'verified',
-    isPublished: true,
-  },
-  {
-    id: 'vimeo-1057581612',
-    title: 'Infinix Campaign 3',
-    slug: 'infinix-campaign-3',
-    category: 'COMMERCIAL',
-    platform: 'vimeo',
-    videoId: '1057581612',
-    videoUrl: 'https://vimeo.com/1057581612',
-    thumbnailUrl: vimeoThumb(
-      '1983561646-3b0e433748e1097cbfa39709de134affff1d751e6ea1345ea0b463ff00615ee3'
-    ),
-    thumbnailSrcSet: vimeoSrcSet(
-      '1983561646-3b0e433748e1097cbfa39709de134affff1d751e6ea1345ea0b463ff00615ee3'
-    ),
-    aspectRatio: '16:9',
-    client: 'Infinix',
-    duration: '00:37',
-    uploadDate: '2025',
-    description:
-      'Infinix Campaign 3 published under Karim El Agamy’s Vimeo portfolio.',
-    credits: [{ role: 'Published Profile', name: 'Karim El Agamy (Vimeo)' }],
-    provisionalCategoryNote: 'Provisional category: Commercial (pending final credit verification)',
     verificationStatus: 'verified',
     isPublished: true,
   },
@@ -756,6 +730,109 @@ export const projects: ProjectItem[] = [
     isPublished: true,
   },
 
+  {
+    id: 'vimeo-1057581612',
+    title: 'Infinix Campaign 3',
+    slug: 'infinix-campaign-3',
+    category: 'REELS',
+    parentGroup: 'Infinix',
+    platform: 'vimeo',
+    videoId: '1057581612',
+    videoUrl: 'https://vimeo.com/1057581612',
+    thumbnailUrl: vimeoThumb(
+      '1983561646-3b0e433748e1097cbfa39709de134affff1d751e6ea1345ea0b463ff00615ee3'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1983561646-3b0e433748e1097cbfa39709de134affff1d751e6ea1345ea0b463ff00615ee3'
+    ),
+    aspectRatio: '16:9',
+    client: 'Infinix',
+    duration: '00:37',
+    uploadDate: '2025',
+    description:
+      'Infinix Campaign 3 published under Karim El Agamy’s Vimeo portfolio.',
+    credits: [{ role: 'Published Profile', name: 'Karim El Agamy (Vimeo)' }],
+    provisionalCategoryNote: 'Provisional category: Commercial (pending final credit verification)',
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+
+  {
+    id: 'vimeo-1048288851',
+    title: "Infinix Compaign 2",
+    slug: 'infinix-compaign-2',
+    category: 'REELS',
+    parentGroup: 'Infinix',
+    platform: 'vimeo',
+    videoId: '1048288851',
+    videoUrl: 'https://vimeo.com/1048288851',
+    thumbnailUrl: vimeoThumb(
+      '1972413779-e04fe9b8d8019f8091603b085ed72bf5971108c4aab157752b191fc869a54b4d'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1972413779-e04fe9b8d8019f8091603b085ed72bf5971108c4aab157752b191fc869a54b4d'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:31',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+
+  {
+    id: 'vimeo-1048286816',
+    title: "Infinix Compaign 1",
+    slug: 'infinix-compaign-1',
+    category: 'REELS',
+    parentGroup: 'Infinix',
+    platform: 'vimeo',
+    videoId: '1048286816',
+    videoUrl: 'https://vimeo.com/1048286816',
+    thumbnailUrl: vimeoThumb(
+      '1972411668-b2a6bf8567f78423cec27e3701844596969130807f89a6f96db7d50ba88289d9'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1972411668-b2a6bf8567f78423cec27e3701844596969130807f89a6f96db7d50ba88289d9'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:48',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-968775627',
+    title: 'Vim',
+    slug: 'vim',
+    category: 'COMMERCIAL',
+    platform: 'vimeo',
+    videoId: '968775627',
+    videoUrl: 'https://vimeo.com/968775627',
+    thumbnailUrl: vimeoThumb(
+      '1882036936-05fb14844ef5093b3448a2c2be4988cc04a3d6346479008104dbd092c91eb852'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1882036936-05fb14844ef5093b3448a2c2be4988cc04a3d6346479008104dbd092c91eb852'
+    ),
+    aspectRatio: '16:9',
+    client: 'VIM Hair Clinic',
+    agency: 'Servix',
+    editor: 'Karim El Agamy',
+    duration: '00:51',
+    uploadDate: '2024',
+    description: 'VIM Hair Clinic commercial, produced with Servix and edited by Karim El Agamy.',
+    credits: [
+      { role: 'Client', name: 'VIM Hair Clinic' },
+      { role: 'Agency', name: 'Servix' },
+      { role: 'Editor', name: 'Karim El Agamy' },
+    ],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
   // ================= REELS -> Infinix =================
   {
     id: 'yt-4XK197Sm8q8',
@@ -1082,28 +1159,6 @@ export const projects: ProjectItem[] = [
     isPublished: true,
   },
   {
-    id: 'vimeo-1048288851',
-    title: "Infinix Compaign 2",
-    slug: 'infinix-compaign-2',
-    category: 'COMMERCIAL',
-    platform: 'vimeo',
-    videoId: '1048288851',
-    videoUrl: 'https://vimeo.com/1048288851',
-    thumbnailUrl: vimeoThumb(
-      '1972413779-e04fe9b8d8019f8091603b085ed72bf5971108c4aab157752b191fc869a54b4d'
-    ),
-    thumbnailSrcSet: vimeoSrcSet(
-      '1972413779-e04fe9b8d8019f8091603b085ed72bf5971108c4aab157752b191fc869a54b4d'
-    ),
-    aspectRatio: '16:9',
-    duration: '00:31',
-    description:
-      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
-    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
-    verificationStatus: 'verified',
-    isPublished: true,
-  },
-  {
     id: 'vimeo-916338587',
     title: "Markiz 1/2",
     slug: 'markiz-1-2',
@@ -1141,28 +1196,6 @@ export const projects: ProjectItem[] = [
     ),
     aspectRatio: '16:9',
     duration: '01:16',
-    description:
-      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
-    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
-    verificationStatus: 'verified',
-    isPublished: true,
-  },
-  {
-    id: 'vimeo-1048286816',
-    title: "Infinix Compaign 1",
-    slug: 'infinix-compaign-1',
-    category: 'COMMERCIAL',
-    platform: 'vimeo',
-    videoId: '1048286816',
-    videoUrl: 'https://vimeo.com/1048286816',
-    thumbnailUrl: vimeoThumb(
-      '1972411668-b2a6bf8567f78423cec27e3701844596969130807f89a6f96db7d50ba88289d9'
-    ),
-    thumbnailSrcSet: vimeoSrcSet(
-      '1972411668-b2a6bf8567f78423cec27e3701844596969130807f89a6f96db7d50ba88289d9'
-    ),
-    aspectRatio: '16:9',
-    duration: '00:48',
     description:
       "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
     credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
@@ -1437,7 +1470,7 @@ export const projects: ProjectItem[] = [
     id: 'vimeo-807105918',
     title: "برومو برنامج ازاي",
     slug: 'project',
-    category: 'PROMO',
+    category: 'COMMERCIAL',
     platform: 'vimeo',
     videoId: '807105918',
     videoUrl: 'https://vimeo.com/807105918',
@@ -1459,7 +1492,7 @@ export const projects: ProjectItem[] = [
     id: 'yt-LwjlLm5ZTlM',
     title: "Clip Zamalek",
     slug: 'clip-zamalek',
-    category: 'PROMO',
+    category: 'COMMERCIAL',
     platform: 'youtube',
     videoId: 'LwjlLm5ZTlM',
     videoUrl: 'https://www.youtube.com/watch?v=LwjlLm5ZTlM',
@@ -2086,4 +2119,22 @@ export const socialLinks = [
     value: 'Social Media & Selected Cuts Folder',
     href: profile.social.googleDrive,
   },
+];
+
+// Commercial page order (top to bottom). Listed videos come first, in this order.
+export const commercialOrder: string[] = [
+  '946600399',
+  'LwjlLm5ZTlM',
+  '956632307',
+  '837635184',
+  '916338587',
+  '968775627',
+  '837635571',
+  '785036031',
+  '791458911',
+  '807105918',
+  '732788535',
+  '762067863',
+  '720329600',
+  '720332738',
 ];

@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
-import { projects } from '../data/portfolio';
+import { projects, commercialOrder } from '../data/portfolio';
 import { useDoorTransition } from '../context/DoorTransitionContext';
 import { PageShell } from '../components/PageShell';
 import { ProjectCard } from '../components/ProjectCard';
@@ -10,7 +10,17 @@ export function CommercialPage() {
   const [hoveredId, setHoveredId] = useState<string | null>(null);
 
   const commercialProjects = useMemo(
-    () => projects.filter((p) => p.isPublished && p.category === 'COMMERCIAL'),
+    () => {
+      const rank = (id: string | null) => {
+        const i = id ? commercialOrder.indexOf(id) : -1;
+        return i === -1 ? commercialOrder.length : i;
+      };
+      return projects
+        .filter((p) => p.isPublished && p.category === 'COMMERCIAL')
+        .map((p, i) => ({ p, i }))
+        .sort((a, b) => rank(a.p.videoId) - rank(b.p.videoId) || a.i - b.i)
+        .map((x) => x.p);
+    },
     []
   );
 

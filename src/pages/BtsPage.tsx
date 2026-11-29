@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { MoveHorizontal, X } from 'lucide-react';
-import { assets, btsItems, BtsItem } from '../data/portfolio';
+import { assets, btsItems, BtsItem, projects } from '../data/portfolio';
+import { ProjectCard } from '../components/ProjectCard';
 import { PageShell } from '../components/PageShell';
 import { ResilientImage } from '../components/ResilientImage';
 
@@ -117,6 +118,7 @@ function GradeComparisonSlider() {
 
 export function BtsPage() {
   const [selectedItem, setSelectedItem] = useState<BtsItem | null>(null);
+  const btsVideos = projects.filter((p) => p.isPublished && p.category === 'BTS');
 
   useEffect(() => {
     if (!selectedItem) return;
@@ -147,6 +149,19 @@ export function BtsPage() {
             Inside Karim El Agamy’s post-production environment—from timeline assembly in Adobe
             Premiere Pro to color finishing and review.
           </p>
+        </div>
+
+        <div className="mt-12 grid grid-cols-1 gap-8 lg:grid-cols-2">
+          {btsVideos.map((project) => (
+            <ProjectCard
+              key={project.id}
+              project={project}
+              isDimmed={false}
+              onHoverStart={() => {}}
+              onHoverEnd={() => {}}
+              sizes="(min-width: 1024px) 46vw, 94vw"
+            />
+          ))}
         </div>
 
         {/* Editorial Gallery using Karim's Real Photos */}
