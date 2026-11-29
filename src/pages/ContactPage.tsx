@@ -1,8 +1,7 @@
 import { FormEvent, useMemo, useState } from 'react';
 import { ArrowUpRight, Check, CheckCircle2, Copy, Mail, MessageCircle } from 'lucide-react';
-import { assets, profile, socialLinks } from '../data/portfolio';
+import { profile, socialLinks } from '../data/portfolio';
 import { PageShell } from '../components/PageShell';
-import { ResilientImage } from '../components/ResilientImage';
 
 interface FormErrors {
   name?: string;
@@ -106,22 +105,6 @@ export function ContactPage() {
             <p className="mt-5 text-lg text-[#B4AAA0]">
               Have a story to tell? Let’s bring it to life.
             </p>
-            <div className="relative aspect-[3/4] min-h-[380px] overflow-hidden border border-white/12 bg-[#111215] lg:aspect-auto lg:flex-1">
-              <ResilientImage
-                src={assets.photos.doorContact}
-                sizes="(min-width: 1024px) 40vw, 94vw"
-                alt="Portrait of Karim El Agamy in a navy blazer over a light collared shirt with warm rim lighting"
-                style={{
-                  objectPosition: '54% 22%',
-                  filter: 'saturate(0.96) contrast(1.04)',
-                }}
-                className="h-full w-full object-cover lg:absolute lg:inset-0"
-              />
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#08090B]/60 via-transparent to-transparent"
-              />
-            </div>
           </div>
 
           <a
@@ -328,23 +311,6 @@ export function ContactPage() {
                   );
                 })}
               </dl>
-            </div>
-
-            <div className="relative min-h-[380px] flex-1 overflow-hidden border border-white/12 bg-[#111215]">
-              <ResilientImage
-                src={assets.photos.doorContact}
-                sizes="(min-width: 1024px) 40vw, 94vw"
-                alt="Portrait of Karim El Agamy in a navy dotted shirt seated at his desk"
-                style={{
-                  objectPosition: '46% 24%',
-                  filter: 'saturate(0.95) contrast(1.04)',
-                }}
-                className="h-full w-full object-cover lg:absolute lg:inset-0"
-              />
-              <div
-                aria-hidden="true"
-                className="absolute inset-0 bg-gradient-to-t from-[#08090B]/60 via-transparent to-transparent"
-              />
             </div>
           </div>
         </div>
