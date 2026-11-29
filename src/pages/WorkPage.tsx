@@ -7,7 +7,6 @@ import {
   projects,
   ReelsGroup,
   reelsGroups,
-  unpublishedManifest,
   workCategories,
   WorkCategory,
 } from '../data/portfolio';
@@ -22,7 +21,6 @@ export function WorkPage() {
   const [selectedReelsGroup, setSelectedReelsGroup] = useState<'ALL' | ReelsGroup>('ALL');
   const [selectedFoodSubfolder, setSelectedFoodSubfolder] = useState<'ALL' | FoodSubfolder>('ALL');
   const [hoveredId, setHoveredId] = useState<string | null>(null);
-  const [manifestOpen, setManifestOpen] = useState(false);
 
   const publishedProjects = useMemo(
     () => projects.filter((p) => p.isPublished && p.verificationStatus === 'verified'),
@@ -44,20 +42,6 @@ export function WorkPage() {
     }
     return list;
   }, [publishedProjects, selectedCategory, selectedReelsGroup, selectedFoodSubfolder]);
-
-  const unverifiedForScope = useMemo(() => {
-    return unpublishedManifest.filter((item) => {
-      if (item.category === 'SHOWREEL') return false;
-      if (selectedCategory !== 'ALL WORK' && item.category !== selectedCategory) return false;
-      if (selectedCategory === 'REELS' && selectedReelsGroup !== 'ALL') {
-        if (item.parentGroup !== selectedReelsGroup) return false;
-        if (selectedReelsGroup === 'Food' && selectedFoodSubfolder !== 'ALL') {
-          return item.subcategory === selectedFoodSubfolder;
-        }
-      }
-      return true;
-    });
-  }, [selectedCategory, selectedReelsGroup, selectedFoodSubfolder]);
 
   const activeCategoryMeta = workCategories.find((c) => c.id === selectedCategory) ?? null;
 
@@ -261,95 +245,21 @@ export function WorkPage() {
               className="mt-12 border border-white/12 bg-[#111215] p-8"
             >
               <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#D89B4E]">
-                Awaiting Verified Video URLs
+                Coming soon
               </p>
               <h2 className="mt-3 font-display text-2xl font-semibold text-[#F4F0E9]">
                 {selectedFoodSubfolder !== 'ALL'
-                  ? `${selectedFoodSubfolder} — Pending Video Links`
-                  : `${selectedReelsGroup !== 'ALL' ? selectedReelsGroup : selectedCategory} — Pending Video Links`}
+                  ? `${selectedFoodSubfolder} — New cuts in progress`
+                  : `${selectedReelsGroup !== 'ALL' ? selectedReelsGroup : selectedCategory} — New cuts in progress`}
               </h2>
               <p className="mt-3 max-w-2xl text-sm leading-relaxed text-[#B4AAA0]">
-                No verified public Vimeo or YouTube link has been matched to this folder yet. The
-                archived items below remain tracked without embedded broken players.
+                Fresh work for this folder is being prepared. In the meantime, browse the rest of the
+                work for the full selection.
               </p>
-
-              {unverifiedForScope.length > 0 && (
-                <ul className="mt-6 grid grid-cols-1 gap-3 border-t border-white/10 pt-6 sm:grid-cols-2 lg:grid-cols-3">
-                  {unverifiedForScope.map((item) => (
-                    <li
-                      key={item.id}
-                      className="flex items-center justify-between gap-3 border border-white/10 bg-[#08090B] px-4 py-3 text-xs"
-                    >
-                      <span className="truncate text-[#F4F0E9]">{item.title}</span>
-                      <span className="font-mono text-[10px] uppercase text-[#B4AAA0] shrink-0">
-                        pending
-                      </span>
-                    </li>
-                  ))}
-                </ul>
-              )}
             </motion.div>
           )}
         </AnimatePresence>
 
-        {/* Unpublished Archive Manifest Disclosure */}
-        {unpublishedManifest.length > 0 && (
-          <div className="mt-20 border-t border-white/12 pt-10">
-            <button
-              type="button"
-              onClick={() => setManifestOpen((prev) => !prev)}
-              aria-expanded={manifestOpen}
-              className="flex w-full items-center justify-between border border-white/12 bg-[#111215] px-6 py-4 text-left transition-colors hover:border-[#D89B4E]/45"
-            >
-              <div>
-                <p className="font-display text-sm font-semibold uppercase tracking-[0.16em] text-[#F4F0E9]">
-                  Unpublished Archive Manifest ({unpublishedManifest.length} Awaiting Video URLs)
-                </p>
-                <p className="mt-1 text-xs text-[#B4AAA0]">
-                  Projects identified in archive folders without public Vimeo or YouTube links yet.
-                </p>
-              </div>
-              <ChevronDown
-                className={`h-4 w-4 shrink-0 text-[#D89B4E] transition-transform duration-200 ${
-                  manifestOpen ? 'rotate-180' : ''
-                }`}
-                aria-hidden="true"
-              />
-            </button>
-
-            {manifestOpen && (
-              <div className="border-x border-b border-white/12 bg-[#08090B] p-6">
-                <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
-                  {unpublishedManifest.map((item) => (
-                    <div
-                      key={item.id}
-                      className="flex flex-col justify-between border border-white/10 bg-[#111215] p-4 text-xs"
-                    >
-                      <div>
-                        <p className="text-[11px] text-[#B4AAA0]">
-                          {item.category}
-                          {item.parentGroup ? ` · ${item.parentGroup}` : ''}
-                          {item.subcategory ? ` · ${item.subcategory}` : ''}
-                        </p>
-                        <p className="mt-1.5 font-display text-sm font-medium text-[#F4F0E9]">
-                          {item.title}
-                        </p>
-                        {item.originalFilename && (
-                          <p className="mt-1 font-mono text-[11px] text-[#B4AAA0]">
-                            {item.originalFilename}
-                          </p>
-                        )}
-                      </div>
-                      <span className="mt-3 font-mono text-[10px] uppercase tracking-[0.14em] text-[#D89B4E]">
-                        Awaiting public link
-                      </span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            )}
-          </div>
-        )}
       </section>
     </PageShell>
   );
