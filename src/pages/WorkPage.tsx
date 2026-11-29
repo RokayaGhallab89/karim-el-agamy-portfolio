@@ -138,6 +138,7 @@ export function WorkPage() {
                   const count = publishedProjects.filter(
                     (p) => p.category === 'REELS' && p.parentGroup === group
                   ).length;
+                  if (count === 0) return null;
                   const isActive = selectedReelsGroup === group;
                   return (
                     <button
@@ -185,6 +186,7 @@ export function WorkPage() {
                         p.parentGroup === 'Food' &&
                         p.subcategory === sub
                     ).length;
+                    if (subCount === 0) return null;
                     const isSubActive = selectedFoodSubfolder === sub;
                     return (
                       <button
