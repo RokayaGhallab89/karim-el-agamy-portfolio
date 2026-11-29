@@ -102,7 +102,8 @@ export function SixDoors() {
                   fallbackLabel={door.title}
                   style={{
                     objectPosition: `${grading.focusX} ${grading.focusY}`,
-                    transform: isHovered ? `scale(${grading.hoverScale})` : 'scale(1.0)',
+                    transformOrigin: `${grading.focusX} 20%`,
+                    transform: `scale(${(grading.baseScale ?? 1) * (isHovered ? grading.hoverScale : 1)})`,
                     filter: isHovered
                       ? grading.hoverFilter
                       : isDimmed
