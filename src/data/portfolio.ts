@@ -1081,6 +1081,670 @@ export const projects: ProjectItem[] = [
     verificationStatus: 'verified',
     isPublished: true,
   },
+  {
+    id: 'vimeo-1048288851',
+    title: "Infinix Compaign 2",
+    slug: 'infinix-compaign-2',
+    category: 'COMMERCIAL',
+    platform: 'vimeo',
+    videoId: '1048288851',
+    videoUrl: 'https://vimeo.com/1048288851',
+    thumbnailUrl: vimeoThumb(
+      '1972413779-e04fe9b8d8019f8091603b085ed72bf5971108c4aab157752b191fc869a54b4d'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1972413779-e04fe9b8d8019f8091603b085ed72bf5971108c4aab157752b191fc869a54b4d'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:31',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-916338587',
+    title: "Markiz 1/2",
+    slug: 'markiz-1-2',
+    category: 'COMMERCIAL',
+    platform: 'vimeo',
+    videoId: '916338587',
+    videoUrl: 'https://vimeo.com/916338587',
+    thumbnailUrl: vimeoThumb(
+      '1803978712-5911c0983d5d3d301cc0a62942f2ff4842295849666c19ea41b1fdf928fc5030'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1803978712-5911c0983d5d3d301cc0a62942f2ff4842295849666c19ea41b1fdf928fc5030'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:46',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-837635184',
+    title: "Erego",
+    slug: 'erego',
+    category: 'COMMERCIAL',
+    platform: 'vimeo',
+    videoId: '837635184',
+    videoUrl: 'https://vimeo.com/837635184',
+    thumbnailUrl: vimeoThumb(
+      '1686209811-856576c8ea531122277ffb65636fd8c138ae0f81b9b248432c08a0b070195636'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1686209811-856576c8ea531122277ffb65636fd8c138ae0f81b9b248432c08a0b070195636'
+    ),
+    aspectRatio: '16:9',
+    duration: '01:16',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-1048286816',
+    title: "Infinix Compaign 1",
+    slug: 'infinix-compaign-1',
+    category: 'COMMERCIAL',
+    platform: 'vimeo',
+    videoId: '1048286816',
+    videoUrl: 'https://vimeo.com/1048286816',
+    thumbnailUrl: vimeoThumb(
+      '1972411668-b2a6bf8567f78423cec27e3701844596969130807f89a6f96db7d50ba88289d9'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1972411668-b2a6bf8567f78423cec27e3701844596969130807f89a6f96db7d50ba88289d9'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:48',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-837635571',
+    title: "Alma Clinic",
+    slug: 'alma-clinic',
+    category: 'COMMERCIAL',
+    platform: 'vimeo',
+    videoId: '837635571',
+    videoUrl: 'https://vimeo.com/837635571',
+    thumbnailUrl: vimeoThumb(
+      '1686210845-0d11b30dd09f924e425b4ba3226191d589d13a059b04fb2f1fa5cf1095bd938f'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1686210845-0d11b30dd09f924e425b4ba3226191d589d13a059b04fb2f1fa5cf1095bd938f'
+    ),
+    aspectRatio: '16:9',
+    duration: '01:25',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-845949445',
+    title: "Making of Alma Clinic",
+    slug: 'making-of-alma-clinic',
+    category: 'BTS',
+    platform: 'vimeo',
+    videoId: '845949445',
+    videoUrl: 'https://vimeo.com/845949445',
+    thumbnailUrl: vimeoThumb(
+      '1698705046-b8dfa6eedcedca454962acc3b8ce36cff2f6d73ca81d0e7319ffc8837af0dd98'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1698705046-b8dfa6eedcedca454962acc3b8ce36cff2f6d73ca81d0e7319ffc8837af0dd98'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:31',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-791458911',
+    title: "Cook Block",
+    slug: 'cook-block',
+    category: 'COMMERCIAL',
+    platform: 'vimeo',
+    videoId: '791458911',
+    videoUrl: 'https://vimeo.com/791458911',
+    thumbnailUrl: vimeoThumb(
+      '1592645404-2dddd61c7de68b4c0e679a60a971463ef4096e8695c3ddd43dfef6b499332061'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1592645404-2dddd61c7de68b4c0e679a60a971463ef4096e8695c3ddd43dfef6b499332061'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:56',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-785036031',
+    title: "Chicken Maze",
+    slug: 'chicken-maze',
+    category: 'COMMERCIAL',
+    platform: 'vimeo',
+    videoId: '785036031',
+    videoUrl: 'https://vimeo.com/785036031',
+    thumbnailUrl: vimeoThumb(
+      '1577261779-99ae25aa7ef0677b371a4efd2981a6aafafd8bf1d2819431c4fd945ccdd05c31'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1577261779-99ae25aa7ef0677b371a4efd2981a6aafafd8bf1d2819431c4fd945ccdd05c31'
+    ),
+    aspectRatio: '16:9',
+    duration: '01:00',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-762067863',
+    title: "Bungy Burger",
+    slug: 'bungy-burger',
+    category: 'COMMERCIAL',
+    platform: 'vimeo',
+    videoId: '762067863',
+    videoUrl: 'https://vimeo.com/762067863',
+    thumbnailUrl: vimeoThumb(
+      '1530448775-d038ea0870ecebaed31eaaf91130fe9ada762c82b5b238cf337cff70ee05b05c'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1530448775-d038ea0870ecebaed31eaaf91130fe9ada762c82b5b238cf337cff70ee05b05c'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:52',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-732788535',
+    title: "Diva",
+    slug: 'diva',
+    category: 'COMMERCIAL',
+    platform: 'vimeo',
+    videoId: '732788535',
+    videoUrl: 'https://vimeo.com/732788535',
+    thumbnailUrl: vimeoThumb(
+      '1474664042-d57f438d23bcee31e43d065ea8f94f22d433190956e2850c87e1b2f146a146f6'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1474664042-d57f438d23bcee31e43d065ea8f94f22d433190956e2850c87e1b2f146a146f6'
+    ),
+    aspectRatio: '16:9',
+    duration: '01:19',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-720329600',
+    title: "Go Fiber",
+    slug: 'go-fiber',
+    category: 'COMMERCIAL',
+    platform: 'vimeo',
+    videoId: '720329600',
+    videoUrl: 'https://vimeo.com/720329600',
+    thumbnailUrl: vimeoThumb(
+      '1450993387-7cc309c37e56b36cc2d35e38f054efc0dcfa3250ef066c886c62a80d1a149917'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1450993387-7cc309c37e56b36cc2d35e38f054efc0dcfa3250ef066c886c62a80d1a149917'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:49',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-720332738',
+    title: "Resala Adv",
+    slug: 'resala-adv',
+    category: 'COMMERCIAL',
+    platform: 'vimeo',
+    videoId: '720332738',
+    videoUrl: 'https://vimeo.com/720332738',
+    thumbnailUrl: vimeoThumb(
+      '1451000742-e9198cae9ffed869515030592ae64f8f15cd6fb34e21050471eb5a87675a8327'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1451000742-e9198cae9ffed869515030592ae64f8f15cd6fb34e21050471eb5a87675a8327'
+    ),
+    aspectRatio: '16:9',
+    duration: '01:41',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-845952390',
+    title: "Showreel 2023",
+    slug: 'showreel-2023',
+    category: 'PROMO',
+    platform: 'vimeo',
+    videoId: '845952390',
+    videoUrl: 'https://vimeo.com/845952390',
+    thumbnailUrl: vimeoThumb(
+      '1698710011-987a5dd3c3e62220a357f9181bba184c96361e6a7e187f902b8f1e636c425a15'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1698710011-987a5dd3c3e62220a357f9181bba184c96361e6a7e187f902b8f1e636c425a15'
+    ),
+    aspectRatio: '16:9',
+    duration: '01:13',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-997379464',
+    title: "Simple Showreel 2024",
+    slug: 'simple-showreel-2024',
+    category: 'PROMO',
+    platform: 'vimeo',
+    videoId: '997379464',
+    videoUrl: 'https://vimeo.com/997379464',
+    thumbnailUrl: vimeoThumb(
+      '1913515512-48e4364a05b6a24f5b4b1c3a3a14590242098db9c04f42ef463ece5a53b4b8f3'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1913515512-48e4364a05b6a24f5b4b1c3a3a14590242098db9c04f42ef463ece5a53b4b8f3'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:22',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-720328246',
+    title: "Showreel Servix 2022",
+    slug: 'showreel-servix-2022',
+    category: 'PROMO',
+    platform: 'vimeo',
+    videoId: '720328246',
+    videoUrl: 'https://vimeo.com/720328246',
+    thumbnailUrl: vimeoThumb(
+      '1450991543-135052ab045d8fa3a8591c6ab957523a7ea58746e6d5828528453093c3ccdcdd'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1450991543-135052ab045d8fa3a8591c6ab957523a7ea58746e6d5828528453093c3ccdcdd'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:28',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-824363707',
+    title: "برنامج ازاي 2023",
+    slug: '2023',
+    category: 'PROMO',
+    platform: 'vimeo',
+    videoId: '824363707',
+    videoUrl: 'https://vimeo.com/824363707',
+    thumbnailUrl: vimeoThumb(
+      '1666187989-5e00b9db42819da8d92a7afcd6d5bc2d5e38eead462401b3fdd694988c852992'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1666187989-5e00b9db42819da8d92a7afcd6d5bc2d5e38eead462401b3fdd694988c852992'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:21',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'vimeo-807105918',
+    title: "برومو برنامج ازاي",
+    slug: 'project',
+    category: 'PROMO',
+    platform: 'vimeo',
+    videoId: '807105918',
+    videoUrl: 'https://vimeo.com/807105918',
+    thumbnailUrl: vimeoThumb(
+      '1629913268-918ca8e1e4504e8107883e1a1bac9a1ab883f1df1c03727afef9584021e50980'
+    ),
+    thumbnailSrcSet: vimeoSrcSet(
+      '1629913268-918ca8e1e4504e8107883e1a1bac9a1ab883f1df1c03727afef9584021e50980'
+    ),
+    aspectRatio: '16:9',
+    duration: '00:51',
+    description:
+      "From Karim El Agamy's Vimeo portfolio, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-LwjlLm5ZTlM',
+    title: "Clip Zamalek",
+    slug: 'clip-zamalek',
+    category: 'PROMO',
+    platform: 'youtube',
+    videoId: 'LwjlLm5ZTlM',
+    videoUrl: 'https://www.youtube.com/watch?v=LwjlLm5ZTlM',
+    thumbnailUrl: ytThumb('LwjlLm5ZTlM'),
+    thumbnailSrcSet: ytSrcSet('LwjlLm5ZTlM'),
+    fallbackThumbnailUrl: ytFallbackThumb('LwjlLm5ZTlM'),
+    aspectRatio: '16:9',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-O6_D_NoUg1w',
+    title: "Showreel",
+    slug: 'showreel',
+    category: 'PROMO',
+    platform: 'youtube',
+    videoId: 'O6_D_NoUg1w',
+    videoUrl: 'https://www.youtube.com/watch?v=O6_D_NoUg1w',
+    thumbnailUrl: ytThumb('O6_D_NoUg1w'),
+    thumbnailSrcSet: ytSrcSet('O6_D_NoUg1w'),
+    fallbackThumbnailUrl: ytFallbackThumb('O6_D_NoUg1w'),
+    aspectRatio: '16:9',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-Qg1n_GUe9cE',
+    title: "Koshary Alzayeem",
+    slug: 'koshary-alzayeem',
+    category: 'REELS',
+    parentGroup: 'Food',
+    platform: 'youtube',
+    videoId: 'Qg1n_GUe9cE',
+    videoUrl: 'https://www.youtube.com/watch?v=Qg1n_GUe9cE',
+    thumbnailUrl: ytThumb('Qg1n_GUe9cE'),
+    thumbnailSrcSet: ytSrcSet('Qg1n_GUe9cE'),
+    fallbackThumbnailUrl: ytFallbackThumb('Qg1n_GUe9cE'),
+    aspectRatio: '9:16',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-vqagMW3GrMo',
+    title: "Saraya Abden",
+    slug: 'saraya-abden',
+    category: 'PROMO',
+    platform: 'youtube',
+    videoId: 'vqagMW3GrMo',
+    videoUrl: 'https://www.youtube.com/watch?v=vqagMW3GrMo',
+    thumbnailUrl: ytThumb('vqagMW3GrMo'),
+    thumbnailSrcSet: ytSrcSet('vqagMW3GrMo'),
+    fallbackThumbnailUrl: ytFallbackThumb('vqagMW3GrMo'),
+    aspectRatio: '16:9',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-THV6YVteTnk',
+    title: "Atori Travel",
+    slug: 'atori-travel',
+    category: 'PROMO',
+    platform: 'youtube',
+    videoId: 'THV6YVteTnk',
+    videoUrl: 'https://www.youtube.com/watch?v=THV6YVteTnk',
+    thumbnailUrl: ytThumb('THV6YVteTnk'),
+    thumbnailSrcSet: ytSrcSet('THV6YVteTnk'),
+    fallbackThumbnailUrl: ytFallbackThumb('THV6YVteTnk'),
+    aspectRatio: '16:9',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-qPOIZAEwfq4',
+    title: "Environas",
+    slug: 'environas',
+    category: 'PROMO',
+    platform: 'youtube',
+    videoId: 'qPOIZAEwfq4',
+    videoUrl: 'https://www.youtube.com/watch?v=qPOIZAEwfq4',
+    thumbnailUrl: ytThumb('qPOIZAEwfq4'),
+    thumbnailSrcSet: ytSrcSet('qPOIZAEwfq4'),
+    fallbackThumbnailUrl: ytFallbackThumb('qPOIZAEwfq4'),
+    aspectRatio: '16:9',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-7wzqAxDTnMI',
+    title: "مسلمين اكاديمي 2",
+    slug: '2',
+    category: 'PROMO',
+    platform: 'youtube',
+    videoId: '7wzqAxDTnMI',
+    videoUrl: 'https://www.youtube.com/watch?v=7wzqAxDTnMI',
+    thumbnailUrl: ytThumb('7wzqAxDTnMI'),
+    thumbnailSrcSet: ytSrcSet('7wzqAxDTnMI'),
+    fallbackThumbnailUrl: ytFallbackThumb('7wzqAxDTnMI'),
+    aspectRatio: '16:9',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-M33uT7dIG9A',
+    title: "ShowReel — Edit",
+    slug: 'showreel-edit',
+    category: 'PROMO',
+    platform: 'youtube',
+    videoId: 'M33uT7dIG9A',
+    videoUrl: 'https://www.youtube.com/watch?v=M33uT7dIG9A',
+    thumbnailUrl: ytThumb('M33uT7dIG9A'),
+    thumbnailSrcSet: ytSrcSet('M33uT7dIG9A'),
+    fallbackThumbnailUrl: ytFallbackThumb('M33uT7dIG9A'),
+    aspectRatio: '16:9',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-2esFBFxhqOI',
+    title: "المصرية للاستثمار الزراعي",
+    slug: 'project',
+    category: 'PROMO',
+    platform: 'youtube',
+    videoId: '2esFBFxhqOI',
+    videoUrl: 'https://www.youtube.com/watch?v=2esFBFxhqOI',
+    thumbnailUrl: ytThumb('2esFBFxhqOI'),
+    thumbnailSrcSet: ytSrcSet('2esFBFxhqOI'),
+    fallbackThumbnailUrl: ytFallbackThumb('2esFBFxhqOI'),
+    aspectRatio: '16:9',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-R50sSO-tN0Y',
+    title: "Film Omnia",
+    slug: 'film-omnia',
+    category: 'PROMO',
+    platform: 'youtube',
+    videoId: 'R50sSO-tN0Y',
+    videoUrl: 'https://www.youtube.com/watch?v=R50sSO-tN0Y',
+    thumbnailUrl: ytThumb('R50sSO-tN0Y'),
+    thumbnailSrcSet: ytSrcSet('R50sSO-tN0Y'),
+    fallbackThumbnailUrl: ytFallbackThumb('R50sSO-tN0Y'),
+    aspectRatio: '16:9',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-YEjHi_VQdYA',
+    title: "Resala — Advert",
+    slug: 'resala-advert',
+    category: 'PROMO',
+    platform: 'youtube',
+    videoId: 'YEjHi_VQdYA',
+    videoUrl: 'https://www.youtube.com/watch?v=YEjHi_VQdYA',
+    thumbnailUrl: ytThumb('YEjHi_VQdYA'),
+    thumbnailSrcSet: ytSrcSet('YEjHi_VQdYA'),
+    fallbackThumbnailUrl: ytFallbackThumb('YEjHi_VQdYA'),
+    aspectRatio: '16:9',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-DlcSpZFj82g',
+    title: "Event 2 — Promo",
+    slug: 'event-2-promo',
+    category: 'REELS',
+    platform: 'youtube',
+    videoId: 'DlcSpZFj82g',
+    videoUrl: 'https://www.youtube.com/watch?v=DlcSpZFj82g',
+    thumbnailUrl: ytThumb('DlcSpZFj82g'),
+    thumbnailSrcSet: ytSrcSet('DlcSpZFj82g'),
+    fallbackThumbnailUrl: ytFallbackThumb('DlcSpZFj82g'),
+    aspectRatio: '9:16',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-XoxOegxGWOk',
+    title: "Event — Promo",
+    slug: 'event-promo',
+    category: 'REELS',
+    platform: 'youtube',
+    videoId: 'XoxOegxGWOk',
+    videoUrl: 'https://www.youtube.com/watch?v=XoxOegxGWOk',
+    thumbnailUrl: ytThumb('XoxOegxGWOk'),
+    thumbnailSrcSet: ytSrcSet('XoxOegxGWOk'),
+    fallbackThumbnailUrl: ytFallbackThumb('XoxOegxGWOk'),
+    aspectRatio: '9:16',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-Og6zedp91OM',
+    title: "Melto",
+    slug: 'melto',
+    category: 'REELS',
+    parentGroup: 'Food',
+    platform: 'youtube',
+    videoId: 'Og6zedp91OM',
+    videoUrl: 'https://www.youtube.com/watch?v=Og6zedp91OM',
+    thumbnailUrl: ytThumb('Og6zedp91OM'),
+    thumbnailSrcSet: ytSrcSet('Og6zedp91OM'),
+    fallbackThumbnailUrl: ytFallbackThumb('Og6zedp91OM'),
+    aspectRatio: '9:16',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-KXA_vrtCCtE',
+    title: "المشرق للسياحة",
+    slug: 'project',
+    category: 'REELS',
+    platform: 'youtube',
+    videoId: 'KXA_vrtCCtE',
+    videoUrl: 'https://www.youtube.com/watch?v=KXA_vrtCCtE',
+    thumbnailUrl: ytThumb('KXA_vrtCCtE'),
+    thumbnailSrcSet: ytSrcSet('KXA_vrtCCtE'),
+    fallbackThumbnailUrl: ytFallbackThumb('KXA_vrtCCtE'),
+    aspectRatio: '9:16',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
+  {
+    id: 'yt-pJGrHFAYB5A',
+    title: "IG",
+    slug: 'ig',
+    category: 'REELS',
+    platform: 'youtube',
+    videoId: 'pJGrHFAYB5A',
+    videoUrl: 'https://www.youtube.com/watch?v=pJGrHFAYB5A',
+    thumbnailUrl: ytThumb('pJGrHFAYB5A'),
+    thumbnailSrcSet: ytSrcSet('pJGrHFAYB5A'),
+    fallbackThumbnailUrl: ytFallbackThumb('pJGrHFAYB5A'),
+    aspectRatio: '9:16',
+    description:
+      "From Karim El Agamy's YouTube channel, edited by Karim El Agamy.",
+    credits: [{ role: 'Editor', name: 'Karim El Agamy' }],
+    verificationStatus: 'verified',
+    isPublished: true,
+  },
 ];
 
 // Unpublished inventory for projects identified in screenshots awaiting exact video URLs
