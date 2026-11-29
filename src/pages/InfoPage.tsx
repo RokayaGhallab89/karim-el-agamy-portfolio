@@ -62,13 +62,13 @@ export function InfoPage() {
           <div className="lg:col-span-5">
             <div className="relative h-full min-h-[380px] overflow-hidden border border-white/12 bg-[#111215]">
               <ResilientImage
-                src={assets.photos.doorInfo}
+                src={assets.photos.infoPortrait}
                 sizes="(min-width: 1024px) 40vw, 94vw"
-                alt="Karim El Agamy seated at his editing workstation beside his monitor"
+                alt="Portrait of Karim El Agamy in a navy blazer over a light collared shirt with warm rim lighting"
                 fallbackLabel="Karim El Agamy"
                 style={{
-                  objectPosition: '62% 28%',
-                  filter: 'saturate(0.86) contrast(1.06)',
+                  objectPosition: '54% 22%',
+                  filter: 'saturate(0.96) contrast(1.04)',
                 }}
                 className="h-full w-full object-cover lg:absolute lg:inset-0"
               />
@@ -281,13 +281,13 @@ export function InfoPage() {
             <div className="lg:col-span-5">
               <div className="relative aspect-[3/4] max-w-sm overflow-hidden border border-white/12 bg-[#08090B] lg:ml-auto">
                 <ResilientImage
-                  src={assets.photos.infoPortrait}
+                  src={assets.photos.doorContact}
                   sizes="(min-width: 1024px) 384px, 90vw"
-                  alt="Portrait of Karim El Agamy in a navy blazer over a light collared shirt with warm rim lighting"
+                  alt="Portrait of Karim El Agamy in a navy dotted shirt seated at his desk"
                   loading="lazy"
                   style={{
-                    objectPosition: '54% 22%',
-                    filter: 'saturate(0.96) contrast(1.04)',
+                    objectPosition: '46% 24%',
+                    filter: 'saturate(0.95) contrast(1.04)',
                   }}
                   className="h-full w-full object-cover"
                 />
