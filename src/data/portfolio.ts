@@ -29,6 +29,7 @@ export type VerificationStatus = 'verified' | 'awaiting_url' | 'needs_review';
 export interface DoorGrading {
   focusX: string;
   focusY: string;
+  baseScale?: number;
   hoverScale: number;
   restOverlayOpacity: number;
   hoverOverlayOpacity: number;
@@ -251,7 +252,8 @@ export const doors: DoorItem[] = [
       'Editorial studio portrait of Karim El Agamy seated at his desk in a navy dotted shirt with warm amber lighting',
     grading: {
       focusX: '44%',
-      focusY: '32%',
+      focusY: '24%',
+      baseScale: 1.32,
       hoverScale: 1.045,
       restOverlayOpacity: 0.78,
       hoverOverlayOpacity: 0.45,
