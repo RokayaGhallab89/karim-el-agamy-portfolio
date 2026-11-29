@@ -251,7 +251,7 @@ export const doors: DoorItem[] = [
     imageAlt:
       'Editorial studio portrait of Karim El Agamy seated at his desk in a navy dotted shirt with warm amber lighting',
     grading: {
-      focusX: '56%',
+      focusX: '30%',
       focusY: '24%',
       baseScale: 1.32,
       hoverScale: 1.045,
